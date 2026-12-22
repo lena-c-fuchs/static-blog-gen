@@ -1,0 +1,9 @@
+# local ignores - lena-c-fuchs
+*.log
+dist/
+*.swp
+.cache/
+*.bak
+.idea/
+bin/
+*.test
